@@ -20,7 +20,7 @@ Examples:
 local moon = require(8288681721)
 
 moon.postPoints(game.Players.callmehSpear, 15, "points")
-``
+```
 This will add 15 points from callmehSpear. 
 ```
 local moon = require(8288681721)
