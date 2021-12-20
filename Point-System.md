@@ -1,4 +1,4 @@
-The Point System is a basic set of 3 functions which all you to create a point system. This uses **numbers only**, so why yes you could use this point system in different ways, storing arrays, strings etc will not work. Only integers. All the player parameters convert the player path to User IDs, so don't worry, it is all ID based.
+The Point System is a basic set of 3 functions which all you to create a point system. This uses **numbers only**, so why yes you could use this point system in different ways, storing arrays, strings etc will not work. Only integers. All the player parameters convert the player path to User IDs, so don't worry, it is all ID based. Remember, these functions must be ran in a Server Script, not a local! Use Remote Functions to get player click data etc.
 
 # postPoints()
 The `postPoints()` function can either add or take away data. With the Point system, using this can add or remove points. This will not return anything, and will only print a success or error message. 
