@@ -1,4 +1,3 @@
-**Experimental Branch**
 # Welcome
 Welcome to the Moonlight Framework community! We are here to make development easier for developers, of all scale, beginner or advanced. With a simple line of code, you can import a massive library of useful functions for your experience on ROBLOX.
 
