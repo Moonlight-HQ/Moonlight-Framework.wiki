@@ -9,7 +9,7 @@ To install Moonlight Framework, you can paste the following line of code into th
 ```
 local moon = require(8288681721)
 ```
-This will always pull the latest version of the framework. And you do not need to manually update it, it happens automatically whenever a new server is started. We declare the `moon` variable because we need to tell your script where the functions come from. Whenever using one of our functions, make sure it is suffixed with `moon`, for example, `moon.getStatus()`.
+This will always pull the latest version of the framework. And you do not need to manually update it, it happens automatically whenever a new server is started. We declare the `moon` variable because we need to tell your script where the functions come from. Whenever using one of our functions, make sure it is suffixed with `moon`, for example, `moon.getVersion()`.
 
 As new versions of the framework are developed, different syntax will be implemented, and that is why we will keep long term support on popular versions, until we can no longer maintainable, which is possible by using a different module ID (different require()). This will let developers stick with old versions of the framework but still being supported, and until deprecated have security updates.
 
