@@ -16,9 +16,9 @@ As new versions of the framework are developed, different syntax will be impleme
 # Testing the install.
 To test that Moonlight Framework was implemented properly, use the following function to get the version printed to the output.
 ```
-moon.getStatus()
+moon.getVersion()
 ```
 This should post the current module's version to the output, grabbed from GitHub.
-You can read up more on the `getStatus()` function <a href="https://github.com/callmehSpear/Moonlight-Framework/wiki/getStatus()">here</a>.
+You can read up more on the `getVersion()` function <a href="https://github.com/callmehSpear/Moonlight-Framework/wiki/getVersion()">here</a>.
 
 Good luck developing!
