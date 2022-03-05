@@ -1,6 +1,5 @@
 # checkPlayerInGroup()
-The `checkPlayerInGroup()` function checks to see if a player is in a group, specified by Group ID. It will print if they are in the group or not.
-Optionally, using `local isInGroup = moon.checkPlayerInGroup(game.Players:WaitForChild("callmehSpear"), 1)` will set `isInGroup` to either true or false to be used in scripts.
+The `checkPlayerInGroup()` function checks to see if a player is in a group, specified by Group ID. It will return `true` if they are in the group, or `false` if not..
 
 # Parameters
 | Name        | Type        | Description |
