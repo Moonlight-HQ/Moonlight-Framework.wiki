@@ -1,6 +1,5 @@
 # getVersion()
-The `getVersion()` function pulls the latest version of the framework from GitHub, which is what the module script version is, and print it to the terminal.
-Optionally, you can use `local ver = (getVersion())` which will store the plain version in the variable ver, in the style of x.x.x, and print the readable version to the output.
+The `getVersion()` function pulls the latest version of the framework from GitHub, which is what the module script version is, and returns the version formatted as `x.x.x`.
 
 # Parameters
 | Name        | Type        | Description |
