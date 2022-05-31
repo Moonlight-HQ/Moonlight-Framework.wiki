@@ -29,7 +29,7 @@ The `banPlayer()` function is similar to the `kickPlayer()` function, where it d
 | Name        | Type        | Description |
 | ----------- | ----------- | ----------- |
 | player      | Path | This parameter needs a game path, for example `game.Players.ROBLOX`, and does not accept IDs, usernames or anything else |
-| reason | String | This number can be positive or negative. Positive will add the amount of points, negative will remove. E.g. `15` or `-15` |
+| reason | String | This is the reason which will show to the player when banned |
 | datastoreName | String | This is the name of the datastore. All your functions must use the same name, unless you want to change datastores. E.g. `banDatastore`
 
 **Returns**
