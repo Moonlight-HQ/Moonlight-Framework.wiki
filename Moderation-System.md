@@ -2,6 +2,7 @@ The moderation system is a basic set of 3 functions which all create the moderat
 
 # kickPlayer()
 The `kickPlayer()` function kicks a player from the game. It is a simple function which could be used for many things.
+
 **Parameters**
 | Name        | Type        | Description |
 | ----------- | ----------- | ----------- |
