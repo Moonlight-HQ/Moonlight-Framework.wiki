@@ -63,7 +63,7 @@ The `unbanPlayer()` function works in conjunction with `banPlayer()`. To unban a
 ```
 local moon = require(8288681721)
 
-moon.unbanPlayer(game.Players.callmehSpear, "banDatabase")
+moon.unbanPlayer(142874436, "banDatabase")
 ```
 This sets callmehSpear's User ID is banned to false.
 
@@ -79,7 +79,7 @@ game.Players.PlayerAdded:Connect(function(player)
 	end)
 	if success then
 		local success, reason = pcall(function()
-			banDatastore:GetAsync(player.UserId.." ban reason?")
+			return banDatastore:GetAsync(player.UserId.." ban reason?")
 		end)
 		if success then
 			if currentlyBanned == true then
