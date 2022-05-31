@@ -13,7 +13,7 @@ This will always pull the latest version of the framework. And you do not need t
 
 As new versions of the framework are developed, different syntax will be implemented, and that is why we will keep long term support on popular versions, until we can no longer maintainable, which is possible by using a different module ID (different require()). This will let developers stick with old versions of the framework but still being supported, and until deprecated have security updates.
 
-# Testing the install.
+# Testing the install
 To test that Moonlight Framework was implemented properly, use the following function to get the version printed to the output.
 ```
 moon.getVersion()
